@@ -98,15 +98,13 @@ Por enquanto não tive nenhum problema com os resultados produzidos pelo Noteboo
 | Dead Letter Queue (DLQ) | Fila para tarefas que falharam N vezes, isso evita perder dados importantes |
 
 ## 🔁 Conjunto de Prompts Reutilizáveis (para revisões futuras)
-```markdown
 1. "Explique o Event Loop detalhando as suas 6 fases e o momento em que cada uma é executada."
 2. "Mostre um padrão de Pool de Workers para processar 1000 itens sem criar 1000 threads."
 3. "Explique o que acontece no Event Loop durante um `while(true)` dentro de um `setTimeout`."
-4. "Como monitorar se o Event Loop está bloqueado em produção? Dê exemplos com 'perf_hooks' e 'diagnostic_channel'."
-5. "Compare o uso de 'setImmediate' vs 'process.nextTick' vs 'setTimeout(..., 0)'. Qual impacta mais a concorrência?"
-6. "Simule um memory leak intencional e mostre como detectá-lo com 'node --inspect' e Chrome DevTools."
+4. "Como monitorar se o Event Loop está bloqueado em produção? Dê exemplos com `perf_hooks` e `diagnostic_channel`."
+5. "Compare o uso de `setImmediate` vs `process.nextTick` vs `setTimeout(..., 0)`. Qual impacta mais a concorrência?"
+6. "Simule um memory leak intencional e mostre como detectá-lo com `node --inspect` e Chrome DevTools."
 7. "Como implementar um Worker Pool eficiente para tarefas de CPU?"
-```
 
 ## 📎 Links Úteis
 - Link público do NotebookLM com este caderno: [Concorrência vs Paralelismo](https://notebooklm.google.com/notebook/0e042880-b879-47f5-a4ed-260bd8dcc3aa)
